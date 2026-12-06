@@ -1,6 +1,8 @@
 # Password Manager
 
 > Every password, one safe place.
+>
+> **Live demo:** https://password-manager-me-bccd.vercel.app/
 
 A simple password manager built with React, Vite and Tailwind CSS. Entries are saved in the browser's `localStorage`, so no backend or account is needed.
 
